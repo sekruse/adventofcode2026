@@ -1,0 +1,5 @@
+[package]
+name = "day00"
+description = "Advent of Code 2026, day 00 - example day with a toy puzzle"
+edition.workspace = true
+version.workspace = true

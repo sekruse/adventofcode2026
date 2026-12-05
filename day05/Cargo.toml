@@ -1,0 +1,8 @@
+[package]
+name = "day05"
+description = "Advent of Code 2026, day 05"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+regex = "1.13.2"
